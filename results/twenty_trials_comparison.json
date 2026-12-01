@@ -1,0 +1,942 @@
+[
+  {
+    "trial": 1,
+    "seed": 1000,
+    "duration_s": 83.10304117202759,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.23594965040683746,
+        "final_angle_deg": 2.2928261387278326e-05,
+        "mean_cart_pos_m": 0.019704455509781837,
+        "mean_energy": 1.6095653199274356,
+        "mean_settling_time_s": 0.8784000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.5084228515625,
+        "energy_J": 11.704791162111674,
+        "settling_time_s": 2.0
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.939513623714447,
+        "recovery_time_s": 0.5800000000000001
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2051590532064438,
+        "final_angle_deg": 1.3677608876605518e-06,
+        "mean_cart_pos_m": 0.013993436470627785,
+        "mean_energy": 1.6520819879071698,
+        "mean_settling_time_s": 0.648
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 8.022965431213379,
+        "energy_J": 9.697557000971365,
+        "settling_time_s": 1.98
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 3.091277837753296,
+        "recovery_time_s": 2.9400000000000004
+      }
+    }
+  },
+  {
+    "trial": 2,
+    "seed": 1037,
+    "duration_s": 83.18798398971558,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.1987871527671814,
+        "final_angle_deg": 2.1045781977591105e-05,
+        "mean_cart_pos_m": 0.014990194700658321,
+        "mean_energy": 1.3457434373551633,
+        "mean_settling_time_s": 0.6904
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.22072696685791,
+        "energy_J": 11.973689681821583,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.2137291431427002,
+        "recovery_time_s": 0.6600000000000001
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.18387873470783234,
+        "final_angle_deg": 4.805191565537825e-06,
+        "mean_cart_pos_m": 0.013657866977155209,
+        "mean_energy": 1.2768411004626423,
+        "mean_settling_time_s": 0.6328
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 7.85233211517334,
+        "energy_J": 9.929742500178346,
+        "settling_time_s": 1.98
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.7931714057922363,
+        "recovery_time_s": 3.04
+      }
+    }
+  },
+  {
+    "trial": 3,
+    "seed": 1074,
+    "duration_s": 83.17613101005554,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2627553641796112,
+        "final_angle_deg": 5.627577775157988e-05,
+        "mean_cart_pos_m": 0.02031085081398487,
+        "mean_energy": 1.9018579127989343,
+        "mean_settling_time_s": 0.9628
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.31678295135498,
+        "energy_J": 11.794609206538896,
+        "settling_time_s": 2.02
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.8960164189338684,
+        "recovery_time_s": 0.52
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2339489907026291,
+        "final_angle_deg": 3.76317757400102e-06,
+        "mean_cart_pos_m": 0.017484253272414207,
+        "mean_energy": 1.8060176415859917,
+        "mean_settling_time_s": 0.8416
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 9.046131134033203,
+        "energy_J": 10.422018324159005,
+        "settling_time_s": 1.92
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.9301419258117676,
+        "recovery_time_s": 3.2
+      }
+    }
+  },
+  {
+    "trial": 4,
+    "seed": 1111,
+    "duration_s": 84.18415522575378,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.21193501353263855,
+        "final_angle_deg": 5.7954853218689095e-06,
+        "mean_cart_pos_m": 0.016714612022042274,
+        "mean_energy": 1.61761296273674,
+        "mean_settling_time_s": 0.7040000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.540858268737793,
+        "energy_J": 11.780675715067312,
+        "settling_time_s": 1.94
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.2029966115951538,
+        "recovery_time_s": 0.7600000000000002
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2005108743906021,
+        "final_angle_deg": 6.141031917650253e-06,
+        "mean_cart_pos_m": 0.015834206715226173,
+        "mean_energy": 1.5027228657080625,
+        "mean_settling_time_s": 0.676
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 7.482851028442383,
+        "energy_J": 10.413273214422922,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.6804001331329346,
+        "recovery_time_s": 3.0600000000000005
+      }
+    }
+  },
+  {
+    "trial": 5,
+    "seed": 1148,
+    "duration_s": 83.60540008544922,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.22812843322753906,
+        "final_angle_deg": 1.1093886769231176e-06,
+        "mean_cart_pos_m": 0.01967284455895424,
+        "mean_energy": 1.6263368059352528,
+        "mean_settling_time_s": 0.8308
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 9.829485893249512,
+        "energy_J": 10.756378223724507,
+        "settling_time_s": 2.08
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.8040564656257629,
+        "recovery_time_s": 0.26000000000000023
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.20648173987865448,
+        "final_angle_deg": 2.7038772714149673e-06,
+        "mean_cart_pos_m": 0.015495763160288334,
+        "mean_energy": 1.629734686599874,
+        "mean_settling_time_s": 0.7295999999999999
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 8.877971649169922,
+        "energy_J": 10.398543276703483,
+        "settling_time_s": 2.2
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.286811351776123,
+        "recovery_time_s": 2.84
+      }
+    }
+  },
+  {
+    "trial": 6,
+    "seed": 1185,
+    "duration_s": 84.93994283676147,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2365627884864807,
+        "final_angle_deg": 6.141821359051391e-05,
+        "mean_cart_pos_m": 0.021612590178847313,
+        "mean_energy": 1.4534079169229028,
+        "mean_settling_time_s": 0.8371999999999999
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 9.832490921020508,
+        "energy_J": 11.49953231557134,
+        "settling_time_s": 1.98
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.7459084987640381,
+        "recovery_time_s": 0.5800000000000001
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2010810226202011,
+        "final_angle_deg": 3.894057499564951e-06,
+        "mean_cart_pos_m": 0.014129058457911015,
+        "mean_energy": 1.499475190064759,
+        "mean_settling_time_s": 0.6751999999999999
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 8.072789192199707,
+        "energy_J": 9.85185893599208,
+        "settling_time_s": 2.02
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 3.423631429672241,
+        "recovery_time_s": 3.1399999999999997
+      }
+    }
+  },
+  {
+    "trial": 7,
+    "seed": 1222,
+    "duration_s": 85.12371683120728,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.23272036015987396,
+        "final_angle_deg": 1.8374950741417706e-05,
+        "mean_cart_pos_m": 0.01681051217019558,
+        "mean_energy": 1.6248648809516029,
+        "mean_settling_time_s": 0.7716
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.370688438415527,
+        "energy_J": 11.647547237071349,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.4383410215377808,
+        "recovery_time_s": 0.8599999999999999
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.21233701705932617,
+        "final_angle_deg": 5.724115908378735e-06,
+        "mean_cart_pos_m": 0.015469488687813282,
+        "mean_energy": 1.5716201750822691,
+        "mean_settling_time_s": 0.7416000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 7.724186897277832,
+        "energy_J": 10.214639341703297,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.8474042415618896,
+        "recovery_time_s": 3.12
+      }
+    }
+  },
+  {
+    "trial": 8,
+    "seed": 1259,
+    "duration_s": 85.00099802017212,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.29241588711738586,
+        "final_angle_deg": 4.702024398284266e-06,
+        "mean_cart_pos_m": 0.023221474140882492,
+        "mean_energy": 1.8950530019110312,
+        "mean_settling_time_s": 1.0579999999999998
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 9.276904106140137,
+        "energy_J": 10.371418715455285,
+        "settling_time_s": 2.22
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.8781846165657043,
+        "recovery_time_s": 0.7000000000000002
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.22477571666240692,
+        "final_angle_deg": 5.832592705701245e-06,
+        "mean_cart_pos_m": 0.016463443636894226,
+        "mean_energy": 1.9350995773032367,
+        "mean_settling_time_s": 0.7487999999999999
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 6.887430667877197,
+        "energy_J": 10.050098253567429,
+        "settling_time_s": 2.0
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.4427740573883057,
+        "recovery_time_s": 2.8200000000000003
+      }
+    }
+  },
+  {
+    "trial": 9,
+    "seed": 1296,
+    "duration_s": 85.652596950531,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.23301316797733307,
+        "final_angle_deg": 0.00010112421296071261,
+        "mean_cart_pos_m": 0.01941128633916378,
+        "mean_energy": 1.7425249608724036,
+        "mean_settling_time_s": 0.8363999999999998
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.276318550109863,
+        "energy_J": 10.767508972838867,
+        "settling_time_s": 2.0
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.129475474357605,
+        "recovery_time_s": 0.48
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.20124056935310364,
+        "final_angle_deg": 6.763388228137046e-06,
+        "mean_cart_pos_m": 0.014404751360416412,
+        "mean_energy": 1.6523161664450408,
+        "mean_settling_time_s": 0.6644000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 7.963598251342773,
+        "energy_J": 9.633102513527744,
+        "settling_time_s": 2.2
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.74139666557312,
+        "recovery_time_s": 2.88
+      }
+    }
+  },
+  {
+    "trial": 10,
+    "seed": 1333,
+    "duration_s": 85.39912700653076,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.22804057598114014,
+        "final_angle_deg": 0.0005187706556171179,
+        "mean_cart_pos_m": 0.017730804160237312,
+        "mean_energy": 1.6047072221310181,
+        "mean_settling_time_s": 0.6988
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.283367156982422,
+        "energy_J": 11.830750306918658,
+        "settling_time_s": 2.02
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.1635698080062866,
+        "recovery_time_s": 0.6200000000000001
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.19551919400691986,
+        "final_angle_deg": 1.4509016637020977e-06,
+        "mean_cart_pos_m": 0.013790088705718517,
+        "mean_energy": 1.620965061595828,
+        "mean_settling_time_s": 0.6
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 6.615286827087402,
+        "energy_J": 9.951087912051937,
+        "settling_time_s": 2.36
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.8115131855010986,
+        "recovery_time_s": 1.3200000000000003
+      }
+    }
+  },
+  {
+    "trial": 11,
+    "seed": 1370,
+    "duration_s": 85.3121407032013,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.24542424082756042,
+        "final_angle_deg": 5.4960237321211025e-06,
+        "mean_cart_pos_m": 0.01664585992693901,
+        "mean_energy": 1.6332355224741044,
+        "mean_settling_time_s": 0.8152000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.227701187133789,
+        "energy_J": 12.066171690487328,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.3197314739227295,
+        "recovery_time_s": 0.7000000000000002
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.21052145957946777,
+        "final_angle_deg": 1.0304542229278013e-05,
+        "mean_cart_pos_m": 0.014857538044452667,
+        "mean_energy": 1.5339263546539703,
+        "mean_settling_time_s": 0.6828
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 8.862972259521484,
+        "energy_J": 10.086040933541526,
+        "settling_time_s": 1.94
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 3.131117343902588,
+        "recovery_time_s": 3.24
+      }
+    }
+  },
+  {
+    "trial": 12,
+    "seed": 1407,
+    "duration_s": 85.67629384994507,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.24430692195892334,
+        "final_angle_deg": 7.997368811629713e-05,
+        "mean_cart_pos_m": 0.018170557916164398,
+        "mean_energy": 1.8176365151563314,
+        "mean_settling_time_s": 0.8320000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.653427124023438,
+        "energy_J": 11.750032292173048,
+        "settling_time_s": 1.94
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.2916957139968872,
+        "recovery_time_s": 0.7400000000000002
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.23427477478981018,
+        "final_angle_deg": 1.3349212167668156e-05,
+        "mean_cart_pos_m": 0.017762375995516777,
+        "mean_energy": 1.7307608469391789,
+        "mean_settling_time_s": 0.84
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 8.723782539367676,
+        "energy_J": 11.085933177680943,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.566070556640625,
+        "recovery_time_s": 3.1399999999999997
+      }
+    }
+  },
+  {
+    "trial": 13,
+    "seed": 1444,
+    "duration_s": 85.91001296043396,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.22418762743473053,
+        "final_angle_deg": 1.1261496183578856e-05,
+        "mean_cart_pos_m": 0.019155390560626984,
+        "mean_energy": 1.67386942450633,
+        "mean_settling_time_s": 0.7724000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.196255683898926,
+        "energy_J": 11.794065762244783,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.9346722960472107,
+        "recovery_time_s": 0.6000000000000001
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.20595039427280426,
+        "final_angle_deg": 6.777569979021791e-06,
+        "mean_cart_pos_m": 0.015027864836156368,
+        "mean_energy": 1.5016575079402514,
+        "mean_settling_time_s": 0.6768000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 8.123242378234863,
+        "energy_J": 10.083330672535844,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.8251030445098877,
+        "recovery_time_s": 3.1399999999999997
+      }
+    }
+  },
+  {
+    "trial": 14,
+    "seed": 1481,
+    "duration_s": 85.15937113761902,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 0.64,
+        "mean_angle_deg": 4.054813385009766,
+        "final_angle_deg": 12.636879920959473,
+        "mean_cart_pos_m": 0.26479172706604004,
+        "mean_energy": 9.687929172620313,
+        "mean_settling_time_s": 10.0
+      },
+      "extreme_tilt": {
+        "survived": 0,
+        "peak_force_N": 12.373213768005371,
+        "energy_J": 16.43468236045425,
+        "settling_time_s": 8.0
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.6970444321632385,
+        "recovery_time_s": 4.140000000000001
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.20342156291007996,
+        "final_angle_deg": 1.0142822247871663e-05,
+        "mean_cart_pos_m": 0.01474159024655819,
+        "mean_energy": 1.3594666869540677,
+        "mean_settling_time_s": 0.6756
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 9.175270080566406,
+        "energy_J": 11.03824150437991,
+        "settling_time_s": 1.94
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 3.276106119155884,
+        "recovery_time_s": 3.3200000000000003
+      }
+    }
+  },
+  {
+    "trial": 15,
+    "seed": 1518,
+    "duration_s": 86.51381301879883,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2194790244102478,
+        "final_angle_deg": 3.4940567275043577e-06,
+        "mean_cart_pos_m": 0.01629321649670601,
+        "mean_energy": 1.627129476430207,
+        "mean_settling_time_s": 0.7303999999999999
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.880780220031738,
+        "energy_J": 11.768464735347118,
+        "settling_time_s": 1.92
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.06594979763031,
+        "recovery_time_s": 0.7000000000000002
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.20705384016036987,
+        "final_angle_deg": 4.360358616395388e-06,
+        "mean_cart_pos_m": 0.015160996466875076,
+        "mean_energy": 1.509722792726982,
+        "mean_settling_time_s": 0.7044
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 7.782384872436523,
+        "energy_J": 10.125499585141286,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 3.012348175048828,
+        "recovery_time_s": 3.16
+      }
+    }
+  },
+  {
+    "trial": 16,
+    "seed": 1555,
+    "duration_s": 87.98863196372986,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.22448813915252686,
+        "final_angle_deg": 1.0819481758517213e-05,
+        "mean_cart_pos_m": 0.016704624518752098,
+        "mean_energy": 1.704497397246995,
+        "mean_settling_time_s": 0.8556
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.74498176574707,
+        "energy_J": 11.880726360564797,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.370840311050415,
+        "recovery_time_s": 1.02
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.21386149525642395,
+        "final_angle_deg": 3.966647909692256e-06,
+        "mean_cart_pos_m": 0.015955587849020958,
+        "mean_energy": 1.6347756817439838,
+        "mean_settling_time_s": 0.8140000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 8.993376731872559,
+        "energy_J": 10.031494526278875,
+        "settling_time_s": 1.94
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.8635053634643555,
+        "recovery_time_s": 3.04
+      }
+    }
+  },
+  {
+    "trial": 17,
+    "seed": 1592,
+    "duration_s": 88.17972016334534,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.24279949069023132,
+        "final_angle_deg": 0.00013673401554115117,
+        "mean_cart_pos_m": 0.018376978114247322,
+        "mean_energy": 1.7244631849331478,
+        "mean_settling_time_s": 0.8515999999999999
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.456437110900879,
+        "energy_J": 11.839498588980257,
+        "settling_time_s": 1.94
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.090957522392273,
+        "recovery_time_s": 1.1
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2189732789993286,
+        "final_angle_deg": 4.890549917035969e-06,
+        "mean_cart_pos_m": 0.01651880517601967,
+        "mean_energy": 1.6541834272076503,
+        "mean_settling_time_s": 0.7600000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 7.774322032928467,
+        "energy_J": 10.248203651017294,
+        "settling_time_s": 1.94
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.9071781635284424,
+        "recovery_time_s": 3.1399999999999997
+      }
+    }
+  },
+  {
+    "trial": 18,
+    "seed": 1629,
+    "duration_s": 88.36717510223389,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.25513187050819397,
+        "final_angle_deg": 1.7112934074248187e-05,
+        "mean_cart_pos_m": 0.020147614181041718,
+        "mean_energy": 2.1504728794742594,
+        "mean_settling_time_s": 0.9812000000000002
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.724344253540039,
+        "energy_J": 11.934306554152707,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.8897743225097656,
+        "recovery_time_s": 0.45999999999999996
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.21651990711688995,
+        "final_angle_deg": 0.0010944107780233026,
+        "mean_cart_pos_m": 0.023312438279390335,
+        "mean_energy": 3.1730892098446195,
+        "mean_settling_time_s": 0.7412000000000001
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 12.140756607055664,
+        "energy_J": 14.244907028459146,
+        "settling_time_s": 3.2600000000000002
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.292548656463623,
+        "recovery_time_s": 1.6600000000000001
+      }
+    }
+  },
+  {
+    "trial": 19,
+    "seed": 1666,
+    "duration_s": 88.52675724029541,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.2300080955028534,
+        "final_angle_deg": 1.7349995005133678e-06,
+        "mean_cart_pos_m": 0.01629246398806572,
+        "mean_energy": 1.7541997883955935,
+        "mean_settling_time_s": 0.742
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.837298393249512,
+        "energy_J": 11.816461011485345,
+        "settling_time_s": 1.92
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 1.2122845649719238,
+        "recovery_time_s": 0.8199999999999998
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.221045583486557,
+        "final_angle_deg": 6.87777173880022e-06,
+        "mean_cart_pos_m": 0.015989867970347404,
+        "mean_energy": 1.6036704555396915,
+        "mean_settling_time_s": 0.732
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 9.492338180541992,
+        "energy_J": 10.1040240372908,
+        "settling_time_s": 1.96
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 2.9440436363220215,
+        "recovery_time_s": 3.2199999999999998
+      }
+    }
+  },
+  {
+    "trial": 20,
+    "seed": 1703,
+    "duration_s": 88.34893202781677,
+    "connectome": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.1966581642627716,
+        "final_angle_deg": 6.993573606450809e-06,
+        "mean_cart_pos_m": 0.015502032823860645,
+        "mean_energy": 1.2301258818404421,
+        "mean_settling_time_s": 0.6851999999999999
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 10.457338333129883,
+        "energy_J": 12.229548427699525,
+        "settling_time_s": 1.98
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 0.8519986867904663,
+        "recovery_time_s": 0.3799999999999999
+      }
+    },
+    "mlp": {
+      "nominal": {
+        "survival_rate": 1.0,
+        "mean_angle_deg": 0.17310422658920288,
+        "final_angle_deg": 2.4099483653117204e-06,
+        "mean_cart_pos_m": 0.013709941878914833,
+        "mean_energy": 1.1709910251017153,
+        "mean_settling_time_s": 0.5776
+      },
+      "extreme_tilt": {
+        "survived": 1,
+        "peak_force_N": 8.036073684692383,
+        "energy_J": 10.580472799100182,
+        "settling_time_s": 1.92
+      },
+      "impulse": {
+        "survived": 1,
+        "max_angle_deg": 3.4291200637817383,
+        "recovery_time_s": 3.26
+      }
+    }
+  }
+]

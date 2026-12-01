@@ -1,0 +1,387 @@
+{
+  "topology_stats": {
+    "connectome_off_diag_edges": 1300,
+    "connectome_total_active_with_autapses": 1579,
+    "connectome_in_degree": {
+      "mean": 4.659498207885305,
+      "std_pop": 5.883167267371795,
+      "max": 53
+    },
+    "connectome_out_degree": {
+      "mean": 4.659498207885305,
+      "std_pop": 4.541584967105388,
+      "max": 42
+    },
+    "random_er_in_degree_across_5seeds": {
+      "mean": 4.65949821472168,
+      "std_pop": 2.121955633163452,
+      "max": 12
+    }
+  },
+  "summary": {
+    "Connectome_Heterogeneous_tau": {
+      "effort_mean": 12.368039872057953,
+      "effort_std": 2.4578871869790397,
+      "effort_ci95": 3.051870031718203,
+      "peak_force_mean": 10.171212196350098,
+      "peak_force_std": 0.8370330805231703,
+      "peak_force_ci95": 1.0393138413912149,
+      "impulse_mean_deg": 1.5062095165252685,
+      "impulse_std_deg": 0.6312101293468982,
+      "impulse_ci95_deg": 0.7837508929115863,
+      "survival_tilt_count": 5,
+      "survival_imp_count": 5
+    },
+    "Connectome_Homogeneous_tau50": {
+      "effort_mean": 11.746421218701979,
+      "effort_std": 0.29954288485226305,
+      "effort_ci95": 0.37193161603915137,
+      "peak_force_mean": 11.120659828186035,
+      "peak_force_std": 0.3377841705253474,
+      "peak_force_ci95": 0.4194144437044457,
+      "impulse_mean_deg": 0.8705450177192688,
+      "impulse_std_deg": 0.3817186126164154,
+      "impulse_ci95_deg": 0.47396625873009296,
+      "survival_tilt_count": 5,
+      "survival_imp_count": 5
+    },
+    "RandomSparse_Heterogeneous_tau": {
+      "effort_mean": 12.049531697737342,
+      "effort_std": 1.037321792878657,
+      "effort_ci95": 1.2880051247696125,
+      "peak_force_mean": 9.911486625671387,
+      "peak_force_std": 0.6078478080694585,
+      "peak_force_ci95": 0.7547427396669195,
+      "impulse_mean_deg": 1.5410272240638734,
+      "impulse_std_deg": 0.6236253778297117,
+      "impulse_ci95_deg": 0.7743331800173744,
+      "survival_tilt_count": 5,
+      "survival_imp_count": 5
+    },
+    "RandomSparse_Homogeneous_tau50": {
+      "effort_mean": 12.001929144826414,
+      "effort_std": 0.4578219266938407,
+      "effort_ci95": 0.5684610039640259,
+      "peak_force_mean": 11.550342750549316,
+      "peak_force_std": 0.5119817551503589,
+      "peak_force_ci95": 0.6357093131073764,
+      "impulse_mean_deg": 0.9295840978622436,
+      "impulse_std_deg": 0.5152723013649524,
+      "impulse_ci95_deg": 0.6397950658764628,
+      "survival_tilt_count": 5,
+      "survival_imp_count": 5
+    },
+    "DegPreserving_Rewired_Het": {
+      "effort_mean": 11.57893314307825,
+      "effort_std": 0.24290823301969938,
+      "effort_ci95": 0.3016104078078521,
+      "peak_force_mean": 10.145578956604004,
+      "peak_force_std": 0.19476513013587818,
+      "peak_force_ci95": 0.24183285019519138,
+      "impulse_mean_deg": 1.0591352701187133,
+      "impulse_std_deg": 0.09686088120943734,
+      "impulse_ci95_deg": 0.12026866903205005,
+      "survival_tilt_count": 5,
+      "survival_imp_count": 5
+    },
+    "DegPreserving_Rewired_Hom": {
+      "effort_mean": 11.893226740963629,
+      "effort_std": 0.35800304124390686,
+      "effort_ci95": 0.4445194875600173,
+      "peak_force_mean": 11.451094055175782,
+      "peak_force_std": 0.2106263023435008,
+      "peak_force_ci95": 0.26152709669470653,
+      "impulse_mean_deg": 0.8345094919204712,
+      "impulse_std_deg": 0.24248915326155715,
+      "impulse_ci95_deg": 0.30109005155979096,
+      "survival_tilt_count": 5,
+      "survival_imp_count": 5
+    }
+  },
+  "per_seed": {
+    "Connectome_Heterogeneous_tau": [
+      {
+        "seed": 1000,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.562669445229043,
+        "tilt_peak_force_N": 10.560859680175781,
+        "survived_imp": true,
+        "impulse_max_deg": 1.1338852643966675
+      },
+      {
+        "seed": 1037,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.768401208353183,
+        "tilt_peak_force_N": 9.29114055633545,
+        "survived_imp": true,
+        "impulse_max_deg": 2.348099946975708
+      },
+      {
+        "seed": 1074,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 16.707063435168582,
+        "tilt_peak_force_N": 11.416930198669434,
+        "survived_imp": true,
+        "impulse_max_deg": 2.0044186115264893
+      },
+      {
+        "seed": 1111,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 10.788552192207158,
+        "tilt_peak_force_N": 9.93338394165039,
+        "survived_imp": true,
+        "impulse_max_deg": 0.9002701044082642
+      },
+      {
+        "seed": 1148,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.013513079331792,
+        "tilt_peak_force_N": 9.653746604919434,
+        "survived_imp": true,
+        "impulse_max_deg": 1.1443736553192139
+      }
+    ],
+    "Connectome_Homogeneous_tau50": [
+      {
+        "seed": 1000,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.874262299635548,
+        "tilt_peak_force_N": 11.176504135131836,
+        "survived_imp": true,
+        "impulse_max_deg": 0.9532300233840942
+      },
+      {
+        "seed": 1037,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.381622944244423,
+        "tilt_peak_force_N": 11.076265335083008,
+        "survived_imp": true,
+        "impulse_max_deg": 1.4279029369354248
+      },
+      {
+        "seed": 1074,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.711132000039093,
+        "tilt_peak_force_N": 11.351003646850586,
+        "survived_imp": true,
+        "impulse_max_deg": 0.5953682661056519
+      },
+      {
+        "seed": 1111,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 12.175100618553845,
+        "tilt_peak_force_N": 11.429305076599121,
+        "survived_imp": true,
+        "impulse_max_deg": 0.44005364179611206
+      },
+      {
+        "seed": 1148,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.58998823103698,
+        "tilt_peak_force_N": 10.570220947265625,
+        "survived_imp": true,
+        "impulse_max_deg": 0.936170220375061
+      }
+    ],
+    "RandomSparse_Heterogeneous_tau": [
+      {
+        "seed": 1000,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.415742982415003,
+        "tilt_peak_force_N": 9.782771110534668,
+        "survived_imp": true,
+        "impulse_max_deg": 1.8613970279693604
+      },
+      {
+        "seed": 1037,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 13.210409973280255,
+        "tilt_peak_force_N": 10.061768531799316,
+        "survived_imp": true,
+        "impulse_max_deg": 2.4790287017822266
+      },
+      {
+        "seed": 1074,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 13.147794720489568,
+        "tilt_peak_force_N": 9.89498233795166,
+        "survived_imp": true,
+        "impulse_max_deg": 1.0771578550338745
+      },
+      {
+        "seed": 1111,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.354652530565366,
+        "tilt_peak_force_N": 10.757035255432129,
+        "survived_imp": true,
+        "impulse_max_deg": 0.9982437491416931
+      },
+      {
+        "seed": 1148,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.119058281936514,
+        "tilt_peak_force_N": 9.06087589263916,
+        "survived_imp": true,
+        "impulse_max_deg": 1.289308786392212
+      }
+    ],
+    "RandomSparse_Homogeneous_tau50": [
+      {
+        "seed": 1000,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.575209662123598,
+        "tilt_peak_force_N": 11.137882232666016,
+        "survived_imp": true,
+        "impulse_max_deg": 1.4407697916030884
+      },
+      {
+        "seed": 1037,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.54325187041812,
+        "tilt_peak_force_N": 11.000566482543945,
+        "survived_imp": true,
+        "impulse_max_deg": 1.5134994983673096
+      },
+      {
+        "seed": 1074,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 12.621930725116142,
+        "tilt_peak_force_N": 11.64115047454834,
+        "survived_imp": true,
+        "impulse_max_deg": 0.7638224363327026
+      },
+      {
+        "seed": 1111,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 12.249322085732475,
+        "tilt_peak_force_N": 12.292800903320312,
+        "survived_imp": true,
+        "impulse_max_deg": 0.4500592350959778
+      },
+      {
+        "seed": 1148,
+        "survived_tilt": true,
+        "tilt_effort_N2s": 12.019931380741737,
+        "tilt_peak_force_N": 11.679313659667969,
+        "survived_imp": true,
+        "impulse_max_deg": 0.4797695279121399
+      }
+    ],
+    "DegPreserving_Rewired_Het": [
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.5771512624676,
+        "tilt_peak_force_N": 10.453070640563965,
+        "survived_imp": true,
+        "impulse_max_deg": 0.9376332759857178,
+        "seed": 1000,
+        "swaps_done": 22074,
+        "edge_overlap_pct": 6.692307692307692
+      },
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.212683423235372,
+        "tilt_peak_force_N": 10.086050987243652,
+        "survived_imp": true,
+        "impulse_max_deg": 1.0558911561965942,
+        "seed": 1037,
+        "swaps_done": 22171,
+        "edge_overlap_pct": 8.692307692307692
+      },
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.872887617005627,
+        "tilt_peak_force_N": 10.195533752441406,
+        "survived_imp": true,
+        "impulse_max_deg": 1.0484797954559326,
+        "seed": 1074,
+        "swaps_done": 22094,
+        "edge_overlap_pct": 6.769230769230769
+      },
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.536213749959513,
+        "tilt_peak_force_N": 10.05478286743164,
+        "survived_imp": true,
+        "impulse_max_deg": 1.2089169025421143,
+        "seed": 1111,
+        "swaps_done": 22139,
+        "edge_overlap_pct": 7.153846153846153
+      },
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.695729662723139,
+        "tilt_peak_force_N": 9.938456535339355,
+        "survived_imp": true,
+        "impulse_max_deg": 1.044755220413208,
+        "seed": 1148,
+        "swaps_done": 22192,
+        "edge_overlap_pct": 7.384615384615385
+      }
+    ],
+    "DegPreserving_Rewired_Hom": [
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.489678420883333,
+        "tilt_peak_force_N": 11.354933738708496,
+        "survived_imp": true,
+        "impulse_max_deg": 1.0907655954360962,
+        "seed": 1000,
+        "swaps_done": 22074,
+        "edge_overlap_pct": 6.692307692307692
+      },
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.867422180828532,
+        "tilt_peak_force_N": 11.73918342590332,
+        "survived_imp": true,
+        "impulse_max_deg": 0.9694101810455322,
+        "seed": 1037,
+        "swaps_done": 22171,
+        "edge_overlap_pct": 8.692307692307692
+      },
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 11.616404564157262,
+        "tilt_peak_force_N": 11.422224044799805,
+        "survived_imp": true,
+        "impulse_max_deg": 0.8999395966529846,
+        "seed": 1074,
+        "swaps_done": 22094,
+        "edge_overlap_pct": 6.769230769230769
+      },
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 12.138667938732354,
+        "tilt_peak_force_N": 11.558090209960938,
+        "survived_imp": true,
+        "impulse_max_deg": 0.4598916172981262,
+        "seed": 1111,
+        "swaps_done": 22139,
+        "edge_overlap_pct": 7.153846153846153
+      },
+      {
+        "survived_tilt": true,
+        "tilt_effort_N2s": 12.353960600216658,
+        "tilt_peak_force_N": 11.181038856506348,
+        "survived_imp": true,
+        "impulse_max_deg": 0.7525404691696167,
+        "seed": 1148,
+        "swaps_done": 22192,
+        "edge_overlap_pct": 7.384615384615385
+      }
+    ]
+  },
+  "rewiring_verification": {
+    "DegPreserving_Rewired_Het": {
+      "mean_swaps": 22134.0,
+      "mean_edge_overlap_pct": 7.338461538461539,
+      "in_out_degree_exact_match": true
+    },
+    "DegPreserving_Rewired_Hom": {
+      "mean_swaps": 22134.0,
+      "mean_edge_overlap_pct": 7.338461538461539,
+      "in_out_degree_exact_match": true
+    }
+  }
+}

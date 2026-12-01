@@ -1,0 +1,173 @@
+{
+  "nominal_100ep": {
+    "C. elegans Connectome": {
+      "survival_rate": 1.0,
+      "mean_effort_N2s": 1.627869922953868,
+      "std_effort_N2s": 1.3443898582903229,
+      "mean_settling_time_s": 1.7582000000000002
+    },
+    "Scale-Matched MLP": {
+      "survival_rate": 1.0,
+      "mean_effort_N2s": 2.4874610441916434,
+      "std_effort_N2s": 2.0432483909639316,
+      "mean_settling_time_s": 0.9538000000000001
+    },
+    "LSTM Controller (H=64)": {
+      "survival_rate": 1.0,
+      "mean_effort_N2s": 1.8627738357758594,
+      "std_effort_N2s": 1.6068031768384317,
+      "mean_settling_time_s": 0.8462000000000002
+    },
+    "LQR Controller": {
+      "survival_rate": 1.0,
+      "mean_effort_N2s": 2.3584042613232947,
+      "std_effort_N2s": 2.1108018672022815,
+      "mean_settling_time_s": 0.6748000000000001
+    }
+  },
+  "tilt_recovery": {
+    "C. elegans Connectome": {
+      "peak_force_N": 9.586628913879395,
+      "effort_N2s": 9.241732483208605,
+      "mechanical_work_J": 1.4002060750400065,
+      "t_sat_s": 0.0,
+      "pct_sat": 0.0,
+      "settling_time_2pct_0.23deg_s": 5.88,
+      "latency_ms": 0.06300508975982666
+    },
+    "Scale-Matched MLP": {
+      "peak_force_N": 18.119050979614258,
+      "effort_N2s": 12.900462551941118,
+      "mechanical_work_J": 0.8000841660096829,
+      "t_sat_s": 0.0,
+      "pct_sat": 0.0,
+      "settling_time_2pct_0.23deg_s": 3.84,
+      "latency_ms": 0.04777252674102783
+    },
+    "LSTM Controller (H=64)": {
+      "peak_force_N": 10.944780349731445,
+      "effort_N2s": 12.538721824500563,
+      "mechanical_work_J": 1.237713353028278,
+      "t_sat_s": 0.0,
+      "pct_sat": 0.0,
+      "settling_time_2pct_0.23deg_s": 3.4,
+      "latency_ms": 0.045142173767089844
+    },
+    "LQR Controller": {
+      "peak_force_N": 20.0,
+      "effort_N2s": 16.18436465458479,
+      "mechanical_work_J": 1.0389353761304723,
+      "t_sat_s": 0.02,
+      "pct_sat": 0.25,
+      "settling_time_2pct_0.23deg_s": 3.2800000000000002,
+      "latency_ms": 0.019452571868896484
+    }
+  },
+  "deterministic_impulse_5N": {
+    "C. elegans Connectome": {
+      "max_angle_deg": 0.35365864634513855
+    },
+    "Scale-Matched MLP": {
+      "max_angle_deg": 1.0472040176391602
+    },
+    "LSTM Controller (H=64)": {
+      "max_angle_deg": 1.9648634195327759
+    },
+    "LQR Controller": {
+      "max_angle_deg": 1.545396089553833
+    }
+  },
+  "monte_carlo_50trials": {
+    "C. elegans Connectome": {
+      "effort_mean": 4.839597064507395,
+      "effort_std": 4.169791008609379,
+      "peak_force_mean": 5.980061970949173,
+      "peak_force_std": 3.372888968048327,
+      "settling_mean": 5.4408,
+      "settling_std": 1.2064382389868933
+    },
+    "Scale-Matched MLP": {
+      "effort_mean": 6.691063706794648,
+      "effort_std": 5.305059954371668,
+      "peak_force_mean": 12.528385628461837,
+      "peak_force_std": 5.9879891604908835,
+      "settling_mean": 3.1812000000000005,
+      "settling_std": 0.8352480750883389
+    },
+    "LQR Controller": {
+      "effort_mean": 7.912253885456889,
+      "effort_std": 6.651882195244049,
+      "peak_force_mean": 12.899972396920184,
+      "peak_force_std": 6.987936281201224,
+      "settling_mean": 2.7892000000000006,
+      "settling_std": 0.582047196347092
+    },
+    "LSTM Controller (H=64)": {
+      "effort_mean": 6.152549177171054,
+      "effort_std": 5.326567073301073,
+      "peak_force_mean": 6.846883891820908,
+      "peak_force_std": 3.8667248897023745,
+      "settling_mean": 2.9404000000000003,
+      "settling_std": 0.5585183021867333
+    }
+  },
+  "perturbation_20trials_fixed_ckpt": {
+    "summary": {
+      "C. elegans Connectome": {
+        "mean_deg": 0.3473260998725891,
+        "std_deg": 0.04756908118724823
+      },
+      "Scale-Matched MLP": {
+        "mean_deg": 1.0282237529754639,
+        "std_deg": 0.1287115216255188
+      },
+      "LSTM Controller (H=64)": {
+        "mean_deg": 1.9287569522857666,
+        "std_deg": 0.22840829193592072
+      },
+      "LQR Controller": {
+        "mean_deg": 1.5171420574188232,
+        "std_deg": 0.17900830507278442
+      }
+    },
+    "stats_connectome_vs_mlp": {
+      "paired_t": -37.52464411981789,
+      "paired_p": 2.7563145486187385e-19,
+      "welch_t": -22.191045814921996,
+      "welch_df": 24.095308303833008,
+      "welch_p": 1.5085500382880616e-17,
+      "mean_diff_deg": -0.6808977723121643,
+      "ci95_low": -0.7188764243754003,
+      "ci95_high": -0.6429191202489283,
+      "cohens_d": -7.017424583435059
+    }
+  },
+  "multi_seed_20trials_training": {
+    "connectome_impulse_mean_deg": 1.0568370401859284,
+    "connectome_impulse_std_deg": 0.217985459708524,
+    "mlp_impulse_mean_deg": 2.8147831678390505,
+    "mlp_impulse_std_deg": 0.3974103435014221,
+    "paired_t": -16.13320779600521,
+    "paired_p": 1.5185457189314555e-12,
+    "welch_t": -17.344616223332253,
+    "welch_p": 5.163503369559003e-17,
+    "mean_diff_deg": -1.7579461276531219,
+    "ci95": [
+      -1.9860113443202572,
+      -1.5298809109859866
+    ],
+    "cohens_d": -5.484849240723764
+  },
+  "connectome_tau_stats": {
+    "min_ms": 5.0,
+    "max_ms": 500.0,
+    "mean_ms": 186.7849884033203,
+    "std_ms": 108.69337463378906,
+    "median_ms": 159.9915008544922,
+    "iqr_ms": [
+      108.84383010864258,
+      245.91107940673828
+    ],
+    "n_below_10ms": 3
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "architectures": {
+    "Connectome": {
+      "per_seed": [
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 12.087690370083052,
+          "tilt_peak_force_N": 10.806441307067871,
+          "survived_imp": true,
+          "impulse_max_deg": 1.0611560344696045,
+          "mc50_mean_effort_N2s": 4.141163382480319,
+          "mc50_mean_peak_N": 5.91956206291914,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 1.0828089714050293,
+          "shock20_fail_count": 0,
+          "seed": 101,
+          "best_val_loss": 0.15750710666179657
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 11.764858418021129,
+          "tilt_peak_force_N": 10.611455917358398,
+          "survived_imp": true,
+          "impulse_max_deg": 1.057752251625061,
+          "mc50_mean_effort_N2s": 4.130244818723834,
+          "mc50_mean_peak_N": 5.898523720502854,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 1.0797408819198608,
+          "shock20_fail_count": 0,
+          "seed": 202,
+          "best_val_loss": 0.15789659321308136
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 12.118143450953061,
+          "tilt_peak_force_N": 10.284212112426758,
+          "survived_imp": true,
+          "impulse_max_deg": 1.130981683731079,
+          "mc50_mean_effort_N2s": 4.144556485366505,
+          "mc50_mean_peak_N": 5.795345177650452,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 1.1546707153320312,
+          "shock20_fail_count": 0,
+          "seed": 303,
+          "best_val_loss": 0.1578199863433838
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 12.202533848779261,
+          "tilt_peak_force_N": 10.577048301696777,
+          "survived_imp": true,
+          "impulse_max_deg": 0.9216728210449219,
+          "mc50_mean_effort_N2s": 4.189779013984208,
+          "mc50_mean_peak_N": 5.8689590400457385,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 0.9419853091239929,
+          "shock20_fail_count": 0,
+          "seed": 404,
+          "best_val_loss": 0.15705132484436035
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 11.368449583831547,
+          "tilt_peak_force_N": 10.363222122192383,
+          "survived_imp": true,
+          "impulse_max_deg": 1.792860984802246,
+          "mc50_mean_effort_N2s": 4.08232746969679,
+          "mc50_mean_peak_N": 5.740841485261917,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 1.8272759914398193,
+          "shock20_fail_count": 0,
+          "seed": 505,
+          "best_val_loss": 0.15617221593856812
+        }
+      ],
+      "summary": {
+        "tilt_effort_N2s": {
+          "mean": 11.90833513433361,
+          "std": 0.34452963938521597,
+          "ci95_halfwidth": 0.4277900495387491,
+          "values": [
+            12.087690370083052,
+            11.764858418021129,
+            12.118143450953061,
+            12.202533848779261,
+            11.368449583831547
+          ]
+        },
+        "tilt_peak_force_N": {
+          "mean": 10.528475952148437,
+          "std": 0.2082566553637015,
+          "ci95_halfwidth": 0.25858479135143747,
+          "values": [
+            10.806441307067871,
+            10.611455917358398,
+            10.284212112426758,
+            10.577048301696777,
+            10.363222122192383
+          ]
+        },
+        "impulse_max_deg": {
+          "mean": 1.1928847551345825,
+          "std": 0.3438650276492396,
+          "ci95_halfwidth": 0.42696482507340355,
+          "values": [
+            1.0611560344696045,
+            1.057752251625061,
+            1.130981683731079,
+            0.9216728210449219,
+            1.792860984802246
+          ]
+        },
+        "mc50_mean_effort_N2s": {
+          "mean": 4.13761423405033,
+          "std": 0.03838258123290825,
+          "ci95_halfwidth": 0.04765826927503371,
+          "values": [
+            4.141163382480319,
+            4.130244818723834,
+            4.144556485366505,
+            4.189779013984208,
+            4.08232746969679
+          ]
+        },
+        "mc50_mean_peak_N": {
+          "mean": 5.84464629727602,
+          "std": 0.07468650736589327,
+          "ci95_halfwidth": 0.0927355473478101,
+          "values": [
+            5.91956206291914,
+            5.898523720502854,
+            5.795345177650452,
+            5.8689590400457385,
+            5.740841485261917
+          ]
+        },
+        "shock20_mean_deg": {
+          "mean": 1.2172963738441467,
+          "std": 0.3495717609150292,
+          "ci95_halfwidth": 0.43405067031688627,
+          "values": [
+            1.0828089714050293,
+            1.0797408819198608,
+            1.1546707153320312,
+            0.9419853091239929,
+            1.8272759914398193
+          ]
+        },
+        "tilt_survival_count": 5,
+        "imp_survival_count": 5,
+        "mc50_total_fails": 0,
+        "mc50_total_trials": 250,
+        "mc50_fail_rate_pct": 0.0,
+        "shock20_total_fails": 0,
+        "shock20_fail_rate_pct": 0.0
+      }
+    },
+    "MLP": {
+      "per_seed": [
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 10.814129531912991,
+          "tilt_peak_force_N": 8.584586143493652,
+          "survived_imp": true,
+          "impulse_max_deg": 3.4384217262268066,
+          "mc50_mean_effort_N2s": 3.9509685787809574,
+          "mc50_mean_peak_N": 5.307784921526909,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 3.5479655265808105,
+          "shock20_fail_count": 0,
+          "seed": 101,
+          "best_val_loss": 0.15679536759853363
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 10.750056039176473,
+          "tilt_peak_force_N": 8.381138801574707,
+          "survived_imp": true,
+          "impulse_max_deg": 3.0509278774261475,
+          "mc50_mean_effort_N2s": 3.9236963105615335,
+          "mc50_mean_peak_N": 5.334251406788826,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 3.153487205505371,
+          "shock20_fail_count": 0,
+          "seed": 202,
+          "best_val_loss": 0.1570722758769989
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 10.758715983419954,
+          "tilt_peak_force_N": 8.925003051757812,
+          "survived_imp": true,
+          "impulse_max_deg": 3.1555333137512207,
+          "mc50_mean_effort_N2s": 3.98044422719416,
+          "mc50_mean_peak_N": 5.474679947495461,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 3.2593750953674316,
+          "shock20_fail_count": 0,
+          "seed": 303,
+          "best_val_loss": 0.1564176231622696
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 11.161371097484514,
+          "tilt_peak_force_N": 8.5563325881958,
+          "survived_imp": true,
+          "impulse_max_deg": 2.7545900344848633,
+          "mc50_mean_effort_N2s": 4.005897487445758,
+          "mc50_mean_peak_N": 5.447265666127205,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 2.8511006832122803,
+          "shock20_fail_count": 0,
+          "seed": 404,
+          "best_val_loss": 0.15686380863189697
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 10.634408098057243,
+          "tilt_peak_force_N": 8.905281066894531,
+          "survived_imp": true,
+          "impulse_max_deg": 3.525454044342041,
+          "mc50_mean_effort_N2s": 3.9107567773097385,
+          "mc50_mean_peak_N": 5.496974154412746,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 3.6566226482391357,
+          "shock20_fail_count": 0,
+          "seed": 505,
+          "best_val_loss": 0.1563522070646286
+        }
+      ],
+      "summary": {
+        "tilt_effort_N2s": {
+          "mean": 10.823736150010234,
+          "std": 0.1997442971147384,
+          "ci95_halfwidth": 0.24801530257388715,
+          "values": [
+            10.814129531912991,
+            10.750056039176473,
+            10.758715983419954,
+            11.161371097484514,
+            10.634408098057243
+          ]
+        },
+        "tilt_peak_force_N": {
+          "mean": 8.6704683303833,
+          "std": 0.23666391757264968,
+          "ci95_halfwidth": 0.29385706612382284,
+          "values": [
+            8.584586143493652,
+            8.381138801574707,
+            8.925003051757812,
+            8.5563325881958,
+            8.905281066894531
+          ]
+        },
+        "impulse_max_deg": {
+          "mean": 3.184985399246216,
+          "std": 0.3099305908713273,
+          "ci95_halfwidth": 0.384829656626948,
+          "values": [
+            3.4384217262268066,
+            3.0509278774261475,
+            3.1555333137512207,
+            2.7545900344848633,
+            3.525454044342041
+          ]
+        },
+        "mc50_mean_effort_N2s": {
+          "mean": 3.9543526762584293,
+          "std": 0.03933670000518742,
+          "ci95_halfwidth": 0.04884296420458314,
+          "values": [
+            3.9509685787809574,
+            3.9236963105615335,
+            3.98044422719416,
+            4.005897487445758,
+            3.9107567773097385
+          ]
+        },
+        "mc50_mean_peak_N": {
+          "mean": 5.4121912192702295,
+          "std": 0.08558401347070188,
+          "ci95_halfwidth": 0.1062665883483567,
+          "values": [
+            5.307784921526909,
+            5.334251406788826,
+            5.474679947495461,
+            5.447265666127205,
+            5.496974154412746
+          ]
+        },
+        "shock20_mean_deg": {
+          "mean": 3.293710231781006,
+          "std": 0.32136264100228806,
+          "ci95_halfwidth": 0.3990244217002227,
+          "values": [
+            3.5479655265808105,
+            3.153487205505371,
+            3.2593750953674316,
+            2.8511006832122803,
+            3.6566226482391357
+          ]
+        },
+        "tilt_survival_count": 5,
+        "imp_survival_count": 5,
+        "mc50_total_fails": 0,
+        "mc50_total_trials": 250,
+        "mc50_fail_rate_pct": 0.0,
+        "shock20_total_fails": 0,
+        "shock20_fail_rate_pct": 0.0
+      }
+    },
+    "LSTM": {
+      "per_seed": [
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 12.308117958225623,
+          "tilt_peak_force_N": 11.368143081665039,
+          "survived_imp": true,
+          "impulse_max_deg": 1.2141658067703247,
+          "mc50_mean_effort_N2s": 4.467070144671403,
+          "mc50_mean_peak_N": 6.370084407031536,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 1.2409789562225342,
+          "shock20_fail_count": 0,
+          "seed": 101,
+          "best_val_loss": 0.16111460328102112
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 12.266797960052452,
+          "tilt_peak_force_N": 11.044405937194824,
+          "survived_imp": true,
+          "impulse_max_deg": 1.362597107887268,
+          "mc50_mean_effort_N2s": 4.511431026273581,
+          "mc50_mean_peak_N": 6.318762340545654,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 1.380750298500061,
+          "shock20_fail_count": 0,
+          "seed": 202,
+          "best_val_loss": 0.16200076043605804
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 12.29526539549794,
+          "tilt_peak_force_N": 11.037096977233887,
+          "survived_imp": true,
+          "impulse_max_deg": 2.6993160247802734,
+          "mc50_mean_effort_N2s": 4.54721784157068,
+          "mc50_mean_peak_N": 6.268224655985832,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 2.759916305541992,
+          "shock20_fail_count": 0,
+          "seed": 303,
+          "best_val_loss": 0.16404090821743011
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 12.328539931038572,
+          "tilt_peak_force_N": 10.826335906982422,
+          "survived_imp": true,
+          "impulse_max_deg": 2.3122096061706543,
+          "mc50_mean_effort_N2s": 4.614899399306063,
+          "mc50_mean_peak_N": 6.269536280035973,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 2.3527016639709473,
+          "shock20_fail_count": 0,
+          "seed": 404,
+          "best_val_loss": 0.1647283285856247
+        },
+        {
+          "survived_tilt": true,
+          "tilt_effort_N2s": 12.7933733511491,
+          "tilt_peak_force_N": 11.071891784667969,
+          "survived_imp": true,
+          "impulse_max_deg": 1.3227550983428955,
+          "mc50_mean_effort_N2s": 4.51874737837864,
+          "mc50_mean_peak_N": 6.2263354444503785,
+          "mc50_fail_count": 0,
+          "shock20_mean_deg": 1.3501293659210205,
+          "shock20_fail_count": 0,
+          "seed": 505,
+          "best_val_loss": 0.16215023398399353
+        }
+      ],
+      "summary": {
+        "tilt_effort_N2s": {
+          "mean": 12.398418919192737,
+          "std": 0.22191837812282977,
+          "ci95_halfwidth": 0.27554806065488807,
+          "values": [
+            12.308117958225623,
+            12.266797960052452,
+            12.29526539549794,
+            12.328539931038572,
+            12.7933733511491
+          ]
+        },
+        "tilt_peak_force_N": {
+          "mean": 11.069574737548828,
+          "std": 0.19365034658973365,
+          "ci95_halfwidth": 0.2404486636001538,
+          "values": [
+            11.368143081665039,
+            11.044405937194824,
+            11.037096977233887,
+            10.826335906982422,
+            11.071891784667969
+          ]
+        },
+        "impulse_max_deg": {
+          "mean": 1.7822087287902832,
+          "std": 0.6767257632466692,
+          "ci95_halfwidth": 0.8402660168803547,
+          "values": [
+            1.2141658067703247,
+            1.362597107887268,
+            2.6993160247802734,
+            2.3122096061706543,
+            1.3227550983428955
+          ]
+        },
+        "mc50_mean_effort_N2s": {
+          "mean": 4.5318731580400735,
+          "std": 0.054585743184351686,
+          "ci95_halfwidth": 0.06777715212720611,
+          "values": [
+            4.467070144671403,
+            4.511431026273581,
+            4.54721784157068,
+            4.614899399306063,
+            4.51874737837864
+          ]
+        },
+        "mc50_mean_peak_N": {
+          "mean": 6.290588625609875,
+          "std": 0.05519319966659446,
+          "ci95_halfwidth": 0.06853140897168247,
+          "values": [
+            6.370084407031536,
+            6.318762340545654,
+            6.268224655985832,
+            6.269536280035973,
+            6.2263354444503785
+          ]
+        },
+        "shock20_mean_deg": {
+          "mean": 1.816895318031311,
+          "std": 0.6921252796902458,
+          "ci95_halfwidth": 0.8593870420380908,
+          "values": [
+            1.2409789562225342,
+            1.380750298500061,
+            2.759916305541992,
+            2.3527016639709473,
+            1.3501293659210205
+          ]
+        },
+        "tilt_survival_count": 5,
+        "imp_survival_count": 5,
+        "mc50_total_fails": 0,
+        "mc50_total_trials": 250,
+        "mc50_fail_rate_pct": 0.0,
+        "shock20_total_fails": 0,
+        "shock20_fail_rate_pct": 0.0
+      }
+    }
+  }
+}

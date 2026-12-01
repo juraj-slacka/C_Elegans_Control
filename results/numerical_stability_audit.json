@@ -1,0 +1,174 @@
+{
+  "tau_summary": {
+    "cart_pendulum": {
+      "min_ms": 5.0,
+      "max_ms": 500.0,
+      "lt_10ms_count": 3,
+      "lt_20ms_count": 6
+    },
+    "ball_on_plane": {
+      "min_ms": 5.0,
+      "max_ms": 191.8118438720703,
+      "lt_10ms_count": 43,
+      "lt_20ms_count": 48
+    }
+  },
+  "cart_pendulum_audit": {
+    "euler_1_baseline": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 9.241732483208605,
+      "tilt_peak_force_N": 9.586628913879395,
+      "survived_imp": true,
+      "impulse_max_deg": 0.35365864634513855,
+      "nominal_20ep_survival": 1.0,
+      "nominal_20ep_effort": 1.7996488441572744,
+      "clip_pct_tilt_plus_imp": 0.6312226204699323,
+      "neurons_ever_clipped": 2,
+      "clip_pct_nominal": 0.7105734767025089
+    },
+    "euler_2": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 9.727953992844661,
+      "tilt_peak_force_N": 9.505426406860352,
+      "survived_imp": true,
+      "impulse_max_deg": 0.38427385687828064,
+      "nominal_20ep_survival": 1.0,
+      "nominal_20ep_effort": 1.885324109144419,
+      "clip_pct_tilt_plus_imp": 0.29549980087614497,
+      "neurons_ever_clipped": 1,
+      "clip_pct_nominal": 0.3456810035842294
+    },
+    "euler_4": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 10.00048614024021,
+      "tilt_peak_force_N": 9.844244956970215,
+      "survived_imp": true,
+      "impulse_max_deg": 0.3955678343772888,
+      "nominal_20ep_survival": 1.0,
+      "nominal_20ep_effort": 1.938484812228062,
+      "clip_pct_tilt_plus_imp": 0.0,
+      "neurons_ever_clipped": 0,
+      "clip_pct_nominal": 0.0
+    },
+    "euler_10": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 10.172580439800782,
+      "tilt_peak_force_N": 9.997525215148926,
+      "survived_imp": true,
+      "impulse_max_deg": 0.4013647139072418,
+      "nominal_20ep_survival": 1.0,
+      "nominal_20ep_effort": 1.9721796881280205,
+      "clip_pct_tilt_plus_imp": 0.0,
+      "neurons_ever_clipped": 0,
+      "clip_pct_nominal": 0.0
+    },
+    "rk4_1": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 10.355558764980108,
+      "tilt_peak_force_N": 10.137375831604004,
+      "survived_imp": true,
+      "impulse_max_deg": 0.4061688184738159,
+      "nominal_20ep_survival": 1.0,
+      "nominal_20ep_effort": 2.0075554670994378,
+      "clip_pct_tilt_plus_imp": 0.6332138590203107,
+      "neurons_ever_clipped": 2,
+      "clip_pct_nominal": 0.7121863799283155
+    },
+    "rk4_4": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 10.291752095947782,
+      "tilt_peak_force_N": 10.085718154907227,
+      "survived_imp": true,
+      "impulse_max_deg": 0.40490320324897766,
+      "nominal_20ep_survival": 1.0,
+      "nominal_20ep_effort": 1.9955318208566457,
+      "clip_pct_tilt_plus_imp": 0.0,
+      "neurons_ever_clipped": 0,
+      "clip_pct_nominal": 0.0
+    },
+    "euler_1_plant_halfdt": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 9.241716714486495,
+      "tilt_peak_force_N": 9.586628913879395,
+      "survived_imp": true,
+      "impulse_max_deg": 0.35365891456604004,
+      "nominal_20ep_survival": 1.0,
+      "nominal_20ep_effort": 1.799645526869955,
+      "clip_pct_tilt_plus_imp": 0.6312226204699323,
+      "neurons_ever_clipped": 2,
+      "clip_pct_nominal": 0.7105734767025089
+    }
+  },
+  "ball_on_plane_audit": {
+    "euler_1_baseline": {
+      "IAE": 0.05350059146094292,
+      "ITAE": 0.02059463839039325,
+      "overshoot_pct": 2.125952255565444,
+      "ess_mm": 0.8659908487086081,
+      "effort_rad2s": 0.034867442749753876,
+      "disturbance_deflection_mm": 12.20858261022817,
+      "clip_pct": 0.0,
+      "neurons_ever_clipped": 0
+    },
+    "euler_2": {
+      "IAE": 0.05342879372274888,
+      "ITAE": 0.02056278629376446,
+      "overshoot_pct": 2.1407769627173057,
+      "ess_mm": 0.8659882179072054,
+      "effort_rad2s": 0.03508871204631065,
+      "disturbance_deflection_mm": 12.21081791878062,
+      "clip_pct": 0.0,
+      "neurons_ever_clipped": 0
+    },
+    "euler_4": {
+      "IAE": 0.05339562690748623,
+      "ITAE": 0.02054820970878234,
+      "overshoot_pct": 2.1484702631163017,
+      "ess_mm": 0.8660172431418003,
+      "effort_rad2s": 0.03519867056774866,
+      "disturbance_deflection_mm": 12.21210819644758,
+      "clip_pct": 0.0,
+      "neurons_ever_clipped": 0
+    },
+    "euler_10": {
+      "IAE": 0.053376760443610345,
+      "ITAE": 0.020540985127148467,
+      "overshoot_pct": 2.153181532831709,
+      "ess_mm": 0.8661884960130988,
+      "effort_rad2s": 0.03526427514649162,
+      "disturbance_deflection_mm": 12.212994361694097,
+      "clip_pct": 0.0,
+      "neurons_ever_clipped": 0
+    },
+    "rk4_1": {
+      "IAE": 0.053363858819155396,
+      "ITAE": 0.0205336717598513,
+      "overshoot_pct": 2.156379461562756,
+      "ess_mm": 0.8659917318454973,
+      "effort_rad2s": 0.03530798318505222,
+      "disturbance_deflection_mm": 12.21347081086835,
+      "clip_pct": 0.0,
+      "neurons_ever_clipped": 0
+    },
+    "rk4_4": {
+      "IAE": 0.05336383788596895,
+      "ITAE": 0.020533964196642104,
+      "overshoot_pct": 2.1563561713840627,
+      "ess_mm": 0.8660209216197536,
+      "effort_rad2s": 0.03530781655793083,
+      "disturbance_deflection_mm": 12.213493108220202,
+      "clip_pct": 0.0,
+      "neurons_ever_clipped": 0
+    },
+    "euler_1_plant_halfdt": {
+      "IAE": 0.05350059311210425,
+      "ITAE": 0.02059464463536783,
+      "overshoot_pct": 2.125951968263244,
+      "ess_mm": 0.8659912296243069,
+      "effort_rad2s": 0.034867442005906336,
+      "disturbance_deflection_mm": 12.20858177963663,
+      "clip_pct": 0.0,
+      "neurons_ever_clipped": 0
+    }
+  }
+}

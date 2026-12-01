@@ -1,0 +1,110 @@
+{
+  "top4_indices": [
+    54,
+    53,
+    56,
+    55
+  ],
+  "top4_degrees": [
+    93,
+    92,
+    46,
+    39
+  ],
+  "top8_indices": [
+    54,
+    53,
+    56,
+    55,
+    149,
+    150,
+    60,
+    59
+  ],
+  "top8_degrees": [
+    93,
+    92,
+    46,
+    39,
+    38,
+    34,
+    28,
+    28
+  ],
+  "cart_pendulum": {
+    "intact": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 9.241732483208605,
+      "tilt_peak_force_N": 9.586628913879395,
+      "survived_imp": true,
+      "impulse_max_deg": 0.35365864634513855
+    },
+    "lesion_top4_hubs": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 8.754146768582089,
+      "tilt_peak_force_N": 9.56928825378418,
+      "survived_imp": true,
+      "impulse_max_deg": 0.3529075086116791
+    },
+    "lesion_top8_hubs": {
+      "survived_tilt": true,
+      "tilt_effort_N2s": 8.829412732823563,
+      "tilt_peak_force_N": 9.50992202758789,
+      "survived_imp": true,
+      "impulse_max_deg": 0.358377069234848
+    },
+    "lesion_random4_nonhub_50draws": {
+      "tilt_survival_count": 50,
+      "imp_survival_count": 50,
+      "effort_mean": 9.272351889180209,
+      "effort_std": 0.2634277179622543,
+      "peak_force_mean": 9.534055805206298,
+      "impulse_mean_deg": 0.36139508545398713
+    },
+    "lesion_random8_nonhub_50draws": {
+      "tilt_survival_count": 50,
+      "imp_survival_count": 50,
+      "effort_mean": 9.286836562062991,
+      "effort_std": 0.35578918892593925,
+      "peak_force_mean": 9.421849670410156,
+      "impulse_mean_deg": 0.36786579310894013
+    }
+  },
+  "ball_on_plane": {
+    "intact": {
+      "IAE": 0.05350059146094292,
+      "overshoot_pct": 2.125952255565444,
+      "ess_mm": 0.8659908487086081,
+      "effort_rad2s": 0.034867442749753876,
+      "hit_rail": false
+    },
+    "lesion_top4_hubs": {
+      "IAE": 0.2821784955214754,
+      "overshoot_pct": 59.66578963885283,
+      "ess_mm": 45.41288227101791,
+      "effort_rad2s": 0.35624207391244894,
+      "hit_rail": false
+    },
+    "lesion_top8_hubs": {
+      "IAE": 0.2010309867693549,
+      "overshoot_pct": 41.88536575881169,
+      "ess_mm": 23.288789865321903,
+      "effort_rad2s": 0.3384643011003194,
+      "hit_rail": false
+    },
+    "lesion_random4_nonhub_50draws": {
+      "IAE_mean": 0.06065096531178545,
+      "IAE_std": 0.011192980811019345,
+      "overshoot_mean": 2.73985213883188,
+      "ess_mm_mean": 2.5242964212027066,
+      "rail_fail_count": 0
+    },
+    "lesion_random8_nonhub_50draws": {
+      "IAE_mean": 0.06386659192265934,
+      "IAE_std": 0.011106001923265075,
+      "overshoot_mean": 2.5803132524804266,
+      "ess_mm_mean": 3.3012471723102617,
+      "rail_fail_count": 0
+    }
+  }
+}
